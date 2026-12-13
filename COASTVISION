@@ -1,0 +1,23 @@
+COASTVISION/
+│
+├── README.md
+├── requirements.txt
+│
+├── docs/
+│   └── SIH2026_Project_Presentation.pdf
+│
+├── hardware/
+│   └── README.md
+│
+├── software/
+│   ├── image_processing/
+│   ├── grain_analysis/
+│   └── mapping/
+│
+├── dataset/
+│   └── README.md
+│
+├── results/
+│   └── README.md
+│
+└── LICENSE
